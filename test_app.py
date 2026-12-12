@@ -71,4 +71,4 @@ def test_supprimer_contact_met_a_jour_csv(tmp_path):
     with app.test_client() as client:
         res = client.post("/supprimer/1", follow_redirects=True)
         assert res.status_code == 200
-        assert b"Benali" not in res.data
+        assert "Benali" not in res.data
